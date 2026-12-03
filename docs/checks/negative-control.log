@@ -1,0 +1,22 @@
+# 反向对照：故意破坏后 check_faq.py 应变红
+
+PASS 删掉一问（总数与分类数量应不符）: exit=1 detected=True
+    AC1 TOTAL 39/40 (数量不符)
+    AC1 CATEGORY 企业微信与员工 AI 助手 7/8 (数量不符)
+    AC3 OVER LIMIT COUNT=0 (limit=150)
+
+PASS 删除某问的升级岗位（4 项应缺一）: exit=1 detected=True
+    AC2 FIELDS 缺项: Q34 缺 升级岗位
+    AC3 OVER LIMIT COUNT=0 (limit=150)
+    FAILURES: 1
+
+PASS 把一条答复加长到 150 字以上（应报超限）: exit=1 detected=True
+    AC3 OVER LIMIT COUNT=1 Q5=226
+    FAILURES: 1
+
+PASS 移除会话存档的「双方同意」（必答项应 MISS）: exit=1 detected=True
+    AC3 OVER LIMIT COUNT=0 (limit=150)
+    AC4 REQUIRED 会话存档须双方同意: MISS (关键词 ['会话存档', '双方同意'])
+    FAILURES: 1
+
+RESULT: PASS

@@ -1,0 +1,21 @@
+FILE: docs\faq.md
+TOTAL QUESTIONS: 40 LIMIT=40
+AC1 TOTAL 40/40 OK
+AC1 CATEGORY 会籍与权益 10/10 OK
+AC1 CATEGORY 会员档案与数据 8/8 OK
+AC1 CATEGORY 匹配与对接 8/8 OK
+AC1 CATEGORY 背书与承诺边界 6/6 OK
+AC1 CATEGORY 企业微信与员工 AI 助手 8/8 OK
+AC1 CATEGORY 名称均落在预期五类内
+AC2 FIELDS 40 问全部 4 项齐全
+AC3 ANSWER CHARS min=66 max=97 limit=150
+AC3 OVER LIMIT COUNT=0 (limit=150)
+AC4 REQUIRED 其他会员的联系方式: HIT Q17 会员要求我们提供其他会员的联系方式，怎么答？ (共 1 问)
+AC4 REQUIRED 担保合作方履约: HIT Q27 会员要求我们担保合作方履约，怎么答？ (共 1 问)
+AC4 REQUIRED 企业微信离职继承: HIT Q34 会员经理离职了，他手里的会员联系人和聊天记录怎么交接？ (共 1 问)
+AC4 REQUIRED 会话存档须双方同意: HIT Q35 企业微信的会话存档，是不是你们想看谁就看谁？ (共 1 问)
+AC4 REQUIRED 副驾话术复核: HIT Q38 副驾起草的话术，为什么还要我自己复核一遍？ (共 1 问)
+STATS WRITTEN: docs/answer-stats.md
+
+FAILURES: 0
+RESULT: PASS
