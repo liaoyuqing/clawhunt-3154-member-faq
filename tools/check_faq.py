@@ -215,6 +215,13 @@ def write_stats(entries: list[dict], stats_path: str, lengths: list[int]) -> str
         f"- 上限：{MAX_ANSWER_CHARS}",
         f"- 超限条数：{over}",
         "",
+        "## 汇总",
+        "",
+        f"40 条标准答复，最短 {lo} 字，最长 {hi} 字，上限 {MAX_ANSWER_CHARS} 字，超限 {over} 条。",
+        "逐条字数：" + "，".join(f"Q{i+1} {n}" for i, n in enumerate(lengths)) + "。",
+        "",
+        "## 逐条明细",
+        "",
         *rows,
         "",
     ]

@@ -12,6 +12,7 @@
 | docs/knowledge-map.md | 知识点地图：按类目列出 40 问，并标出 5 个必答题号 |
 | docs/answer-stats.md | 逐条答复字数统计（脚本生成） |
 | tools/check_faq.py | 自检脚本：结构、字数、分类数量、必答覆盖 |
+| tools/annotate_counts.py | 为每条标准答复补写/刷新「字数」标注行（幂等，可重复运行） |
 | tools/negative_control.py | 反向对照：故意破坏 FAQ 副本，验证自检会变红 |
 | docs/checks/check-faq.log | 自检脚本最近一次完整输出 |
 | docs/checks/negative-control.log | 反向对照最近一次完整输出 |
@@ -23,9 +24,15 @@
 
 ## 运行方法
 
-在仓库根目录执行：
+在仓库根目录执行（先补字数标注，再跑自检）：
 
+    python tools/annotate_counts.py
     python tools/check_faq.py
+
+```text
+ANNOTATED: 40 条标准答复已写入字数标注 -> docs\faq.md
+RESULT: PASS
+```
 
 预期输出末行：
 
